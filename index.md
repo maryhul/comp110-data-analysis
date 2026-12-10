@@ -17,19 +17,19 @@ Three visualizations were created to examine the distribution of difficulty scor
 
 ## Visualization 1: Distribution of Course Difficulty
 
-![Distribution of course difficulty](static/imgs/graph1.png)
+<img src="static/imgs/graph1.png" alt="Distribution of course difficulty" width="600" style="max-width:100%; height:auto;">
 
 The box plot demonstrates that students with less programming experience generally reported higher difficulty scores. Students with over two years of programming experience reported a median difficulty score of approximately 2 out of 7.
 
 ## Visualization 2: Average Course Difficulty
 
-![Average course difficulty](static/imgs/graph2.png)
+<img src="static/imgs/graph2.png" alt="Average course difficulty" width="600" style="max-width:100%; height:auto;">
 
 Average perceived difficulty decreased as previous programming experience increased. Students with little to no programming experience reported an average difficulty score of approximately 4.5 out of 7, compared to approximately 2.2 out of 7 among students with over two years of experience.
 
 ## Visualization 3: Percentage of Students Reporting High Difficulty
 
-![Percentage reporting high difficulty](static/imgs/graph3.png)
+<img src="static/imgs/graph3.png" alt="Percentage reporting high difficulty" width="600" style="max-width:100%; height:auto;">
 
 High difficulty was defined as a difficulty rating of 5 or higher on the seven-point scale.
 
